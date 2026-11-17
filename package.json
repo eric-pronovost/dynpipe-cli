@@ -1,0 +1,32 @@
+{
+  "name": "dynpipe-cli",
+  "version": "1.0.0",
+  "description": "Direct Peer-to-Peer (WebRTC) file and Unix pipe transfer tool for terminals and browsers.",
+  "homepage": "https://dynpipe.com",
+  "main": "cli.js",
+  "bin": {
+    "dynpipe": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test test.js",
+    "build": "mkdir -p bin/linux-x64 && pkg . --target node18-linuxstatic-x64 --output bin/linux-x64/dynpipe",
+    "build:linux:arm": "mkdir -p bin/linux-arm64 && pkg . --target node18-linuxstatic-arm64 --output bin/linux-arm64/dynpipe --public-packages \"*\"",
+    "build:win": "mkdir -p bin/win-x64 && pkg . --target node18-win-x64 --output bin/win-x64/dynpipe.exe --public-packages \"*\"",
+    "build:mac:intel": "mkdir -p bin/mac-intel && pkg . --target node18-macos-x64 --output bin/mac-intel/dynpipe_unsigned --public-packages \"*\"",
+    "build:mac:arm": "mkdir -p bin/mac-arm && pkg . --target node18-macos-arm64 --output bin/mac-arm/dynpipe_unsigned --public-packages \"*\""
+  },
+  "keywords": [
+    "p2p",
+    "file-transfer",
+    "webrtc",
+    "cli",
+    "unix-pipe",
+    "dynpipe"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "socket.io-client": "^4.8.3",
+    "werift": "^0.23.0"
+  }
+}
+
