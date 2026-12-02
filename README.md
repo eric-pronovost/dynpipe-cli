@@ -34,9 +34,21 @@ Unlike traditional CLI transfer tools (`magic-wormhole`, `croc`, `scp`), **dynpi
 
 ## Installation
 
-### Linux (x64 &amp; ARM64 / Raspberry Pi) &amp; macOS (Intel)
+### Via npm / npx (macOS Apple Silicon M1–M4, macOS Intel, Linux &amp; Windows)
 
-Install the standalone binary with a single command:
+Requires Node.js 18+:
+
+```bash
+# Install globally (provides the `dynpipe` command)
+npm install -g dynpipe-cli
+
+# Or run instantly without installing
+npx dynpipe-cli send archive.tar.gz
+```
+
+### Standalone Binary — Linux (x64 &amp; ARM64 / Raspberry Pi) &amp; macOS (Intel)
+
+Install the standalone binary (no Node.js required) with a single command:
 
 ```bash
 curl -fsSL https://dynpipe.com/install.sh | sh

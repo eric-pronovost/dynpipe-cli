@@ -1,11 +1,25 @@
 {
   "name": "dynpipe-cli",
   "version": "1.0.0",
-  "description": "Direct Peer-to-Peer (WebRTC) file and Unix pipe transfer tool for terminals and browsers.",
+  "description": "Direct Peer-to-Peer (WebRTC) file transfer and Unix pipe tool between terminals and web browsers.",
   "homepage": "https://dynpipe.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eric-pronovost/dynpipe-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/eric-pronovost/dynpipe-cli/issues"
+  },
   "main": "cli.js",
   "bin": {
-    "dynpipe": "./cli.js"
+    "dynpipe": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
   },
   "scripts": {
     "test": "node --test test.js",
@@ -21,6 +35,8 @@
     "webrtc",
     "cli",
     "unix-pipe",
+    "file-sharing",
+    "magic-wormhole",
     "dynpipe"
   ],
   "license": "MIT",
@@ -29,4 +45,3 @@
     "werift": "^0.23.0"
   }
 }
-
